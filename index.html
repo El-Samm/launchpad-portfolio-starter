@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- TODO: put your own name and town in the title and description -->
+    <title>Your Name | Web developer in Your Town</title>
+    <meta name="description" content="Your Name builds simple, fast websites for small businesses in Your Town, Kenya.">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="container nav" aria-label="Main">
+        <a class="brand" href="#top">Your Name</a>
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- HERO: who you are, in one line -->
+      <section id="top" class="hero container" aria-labelledby="hero-title">
+        <p class="eyebrow">Web developer</p>
+        <h1 id="hero-title">Hi, I'm Your Name.</h1>
+        <p class="lead">I build websites for small businesses in Your Town.</p>
+        <p class="actions">
+          <a class="button" href="#projects">See my work</a>
+          <a class="button button-outline" href="#contact">Talk to me</a>
+        </p>
+      </section>
+
+      <!-- PROJECTS: three cards. Copy a whole <article> to add more. -->
+      <section id="projects" class="container" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="images/project-placeholder.svg" alt="Screenshot of Project one" width="640" height="400" loading="lazy">
+            <div class="card-body">
+              <h3>Project one</h3>
+              <p>One or two sentences: what it is and who it is for. For example, a booking page for a salon.</p>
+              <p class="tools"><span class="visually-hidden">Tools used: </span>HTML · CSS · JavaScript</p>
+              <p class="links">
+                <a href="https://example.com">Live site<span class="visually-hidden"> for Project one</span></a>
+                <a href="https://github.com/">Code<span class="visually-hidden"> for Project one</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/project-placeholder.svg" alt="Screenshot of Project two" width="640" height="400" loading="lazy">
+            <div class="card-body">
+              <h3>Project two</h3>
+              <p>One or two sentences: what it is and who it is for.</p>
+              <p class="tools"><span class="visually-hidden">Tools used: </span>React · Vite</p>
+              <p class="links">
+                <a href="https://example.com">Live site<span class="visually-hidden"> for Project two</span></a>
+                <a href="https://github.com/">Code<span class="visually-hidden"> for Project two</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/project-placeholder.svg" alt="Screenshot of Project three" width="640" height="400" loading="lazy">
+            <div class="card-body">
+              <h3>Project three</h3>
+              <p>One or two sentences: what it is and who it is for.</p>
+              <p class="tools"><span class="visually-hidden">Tools used: </span>Node.js · Express</p>
+              <p class="links">
+                <a href="https://example.com">Live site<span class="visually-hidden"> for Project three</span></a>
+                <a href="https://github.com/">Code<span class="visually-hidden"> for Project three</span></a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ABOUT: a short, honest paragraph -->
+      <section id="about" class="container narrow" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <p>
+          Write 3 or 4 sentences. Where you are, what you are learning, and what kind of
+          work you want. For example: the shops, salons and schools you would like to help.
+        </p>
+        <p>Skills: HTML, CSS, JavaScript, Git and GitHub.</p>
+      </section>
+
+      <!-- CONTACT: WhatsApp and email -->
+      <section id="contact" class="container narrow" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>Need a website for your business? Send me a message.</p>
+        <ul class="contact-list">
+          <li>
+            <!-- wa.me link: country code 254, then your number without the first 0 -->
+            <a class="button" href="https://wa.me/254700000000">WhatsApp me</a>
+          </li>
+          <li>
+            <a class="button button-outline" href="mailto:you@example.com">you@example.com</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="container">© 2026 Your Name. Built with HTML and CSS.</p>
+    </footer>
+  </body>
+</html>
